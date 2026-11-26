@@ -1,5 +1,8 @@
 # Game Overview
 
+
+<img width="450" height="783" alt="Demo Img" src="https://github.com/user-attachments/assets/adeccb35-8a1d-4bf6-b98f-2f7918201e65" />
+
 This project is a basic Slot Machine Game developed in Unity as part of the assignment.
 The game includes smooth reel spinning animations, randomized outcomes using RNG, symbol matching win logic,
 and payout simulation based on winning combinations.
